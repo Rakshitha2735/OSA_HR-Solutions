@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "employeeId": "123",
+    "month": "02",
+    "year": "2026",
+    "baseSalary": "200",
+    "deductions": "300",
+    "bonus": "400",
+    "netSalary": "-100400",
+    "createdAt": "2026-02-17T05:10:32.802Z"
+  },
+  {
+    "id": 2,
+    "employeeId": "236",
+    "month": "03",
+    "year": "2026",
+    "baseSalary": "500",
+    "deductions": "300",
+    "bonus": "600",
+    "netSalary": "200600",
+    "createdAt": "2026-02-17T11:23:49.491Z"
+  }
+]

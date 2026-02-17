@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "raku",
+    "email": "raku@gmail.com",
+    "password": "$2a$10$UyGWw3Ob/tA1FZY5ewGw9u69nfIx0SrLNjqGXTv6F5eLGK/IvT/jO",
+    "phone": "09019743390",
+    "department": "",
+    "position": "Frontend developer",
+    "address": "No. 19/A, 1st Cross, Sharadha Nagar, Chunchaghatta Main Road, J.P. Nagar 7th Phase, Bangalore - 560 062.",
+    "bio": ""
+  },
+  {
+    "id": 2,
+    "name": "Sanjana",
+    "email": "sana@gmail.com",
+    "password": "$2a$10$tCfry0P10QoMhT66flpqsu/vngWhjrAkY9BA2oZot8uelq6sXxXWS",
+    "phone": "9019743390",
+    "department": "CSE",
+    "position": "Frontend developer",
+    "address": "No. 19/A, 1st Cross, Sharadha Nagar, Chunchaghatta Main Road, J.P. Nagar 7th Phase, Bangalore - 560 062.",
+    "bio": ""
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "employeeId": null,
+    "leaveType": "sick",
+    "startDate": "2026-02-18",
+    "endDate": "2026-02-20",
+    "reason": "sick leave",
+    "status": "approved",
+    "createdAt": "2026-02-17T05:05:53.052Z"
+  },
+  {
+    "id": 2,
+    "employeeId": null,
+    "leaveType": "vacation",
+    "startDate": "2026-02-18",
+    "endDate": "2026-02-21",
+    "reason": "Vacation",
+    "status": "rejected",
+    "createdAt": "2026-02-17T11:23:05.043Z"
+  }
+]
